@@ -1,0 +1,27 @@
+{
+  "slug": "AmazerQuadFX",
+  "name": "AmazerQuad FX",
+  "version": "2.0.0",
+  "license": "GPL-3.0-or-later",
+  "brand": "Warrior Audio Labs",
+  "author": "Warrior Audio Labs",
+  "authorEmail": "",
+  "authorUrl": "https://github.com/warrior-audio-labs",
+  "pluginUrl": "https://github.com/warrior-audio-labs/AmazerQuadFX",
+  "manualUrl": "https://github.com/warrior-audio-labs/AmazerQuadFX",
+  "sourceUrl": "https://github.com/warrior-audio-labs/AmazerQuadFX",
+  "donateUrl": "",
+  "changelogUrl": "",
+  "modules": [
+    {
+      "slug": "AmazerQuadFX",
+      "name": "AmazerQuad FX",
+      "description": "Accessible stereo multi-effects processor with ladder/multimode filters, overdrive, chorus, ping-pong delay, and reverb, with envelopes, LFOs, and assignable CV for RackAccess.",
+      "tags": [
+        "Effect",
+        "Filter",
+        "Utility"
+      ]
+    }
+  ]
+}

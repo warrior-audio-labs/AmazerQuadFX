@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="243.8mm" height="128.5mm" viewBox="0 0 243.8 128.5">
+<rect width="243.8" height="128.5" fill="#1f2630"/>
+<rect x="0.3" y="0.3" width="243.2" height="127.9" fill="none" stroke="#4a5560"/>
+<text x="121.90" y="5.41" font-family="Arial, sans-serif" font-size="4" fill="#f0f0f0" text-anchor="middle" font-weight="bold">AmazerQuad FX</text>
+<text x="15.24" y="26.04" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">Ladder Freq</text>
+<text x="32.85" y="26.04" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">Lad Res</text>
+<text x="50.45" y="26.04" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">Lad Byp</text>
+<text x="68.06" y="26.04" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">Drive</text>
+<text x="85.67" y="26.04" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">Drv Byp</text>
+<text x="103.28" y="26.04" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">Multi Freq</text>
+<text x="120.88" y="26.04" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">Multi Res</text>
+<text x="138.49" y="26.04" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">Multi Mode</text>
+<text x="156.10" y="26.04" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">Multi Byp</text>
+<text x="15.24" y="44.64" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">Env1 A</text>
+<text x="32.85" y="44.64" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">D</text>
+<text x="50.45" y="44.64" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">S</text>
+<text x="68.06" y="44.64" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">R</text>
+<text x="85.67" y="44.64" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">Dest</text>
+<text x="103.28" y="44.64" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">Amt</text>
+<text x="120.88" y="44.64" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">Env2 A</text>
+<text x="138.49" y="44.64" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">D</text>
+<text x="156.10" y="44.64" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">S</text>
+<text x="173.71" y="44.64" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">R</text>
+<text x="191.32" y="44.64" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">Dest</text>
+<text x="208.92" y="44.64" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">Amt</text>
+<text x="15.24" y="59.85" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">LFO1 Rate</text>
+<text x="32.85" y="59.85" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">Wave</text>
+<text x="50.45" y="59.85" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">Dest</text>
+<text x="68.06" y="59.85" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">Amt</text>
+<text x="85.67" y="59.85" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">LFO2 Rate</text>
+<text x="103.28" y="59.85" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">Wave</text>
+<text x="120.88" y="59.85" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">Dest</text>
+<text x="138.49" y="59.85" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">Amt</text>
+<text x="156.10" y="59.85" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">As1 Dest</text>
+<text x="173.71" y="59.85" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">Amt</text>
+<text x="191.32" y="59.85" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">As2 Dest</text>
+<text x="208.92" y="59.85" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">Amt</text>
+<text x="15.24" y="73.38" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">As3 Dest</text>
+<text x="32.85" y="73.38" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">Amt</text>
+<text x="50.45" y="73.38" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">Ladder CV</text>
+<text x="68.06" y="73.38" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">Multi CV</text>
+<text x="85.67" y="73.38" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">Drive CV</text>
+<text x="103.28" y="73.38" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">Delay CV</text>
+<text x="15.24" y="88.60" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">Rate</text>
+<text x="32.85" y="88.60" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">Depth</text>
+<text x="50.45" y="88.60" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">Mix</text>
+<text x="68.06" y="88.60" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">Send</text>
+<text x="15.24" y="102.12" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">Time</text>
+<text x="32.85" y="102.12" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">Sync</text>
+<text x="50.45" y="102.12" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">Feedbk</text>
+<text x="68.06" y="102.12" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">PingPong</text>
+<text x="85.67" y="102.12" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">Mix</text>
+<text x="103.28" y="102.12" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">Send</text>
+<text x="15.24" y="114.97" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">Decay</text>
+<text x="32.85" y="114.97" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">Pre-dly</text>
+<text x="50.45" y="114.97" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">Tone</text>
+<text x="68.06" y="114.97" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">Mix</text>
+<text x="85.67" y="114.97" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">Send</text>
+<text x="103.28" y="114.97" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">Main</text>
+<text x="230.26" y="11.50" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">Main L</text>
+<text x="230.26" y="24.35" font-family="Arial, sans-serif" font-size="1.9" fill="#d7dde2" text-anchor="middle">Main R</text>
+<text x="11.85" y="125.79" font-family="Arial, sans-serif" font-size="1.7" fill="#d7dde2" text-anchor="middle">Audio L</text>
+<text x="24.38" y="125.79" font-family="Arial, sans-serif" font-size="1.7" fill="#d7dde2" text-anchor="middle">Audio R</text>
+<text x="36.91" y="125.79" font-family="Arial, sans-serif" font-size="1.7" fill="#d7dde2" text-anchor="middle">Chor L</text>
+<text x="49.44" y="125.79" font-family="Arial, sans-serif" font-size="1.7" fill="#d7dde2" text-anchor="middle">Chor R</text>
+<text x="61.97" y="125.79" font-family="Arial, sans-serif" font-size="1.7" fill="#d7dde2" text-anchor="middle">Delay L</text>
+<text x="74.49" y="125.79" font-family="Arial, sans-serif" font-size="1.7" fill="#d7dde2" text-anchor="middle">Delay R</text>
+<text x="87.02" y="125.79" font-family="Arial, sans-serif" font-size="1.7" fill="#d7dde2" text-anchor="middle">Rev L</text>
+<text x="99.55" y="125.79" font-family="Arial, sans-serif" font-size="1.7" fill="#d7dde2" text-anchor="middle">Rev R</text>
+<text x="112.08" y="125.79" font-family="Arial, sans-serif" font-size="1.7" fill="#d7dde2" text-anchor="middle">Gate</text>
+<text x="124.61" y="125.79" font-family="Arial, sans-serif" font-size="1.7" fill="#d7dde2" text-anchor="middle">Clock</text>
+<text x="137.14" y="125.79" font-family="Arial, sans-serif" font-size="1.7" fill="#d7dde2" text-anchor="middle">Ladder CV</text>
+<text x="149.67" y="125.79" font-family="Arial, sans-serif" font-size="1.7" fill="#d7dde2" text-anchor="middle">Multi CV</text>
+<text x="162.19" y="125.79" font-family="Arial, sans-serif" font-size="1.7" fill="#d7dde2" text-anchor="middle">Drive CV</text>
+<text x="174.72" y="125.79" font-family="Arial, sans-serif" font-size="1.7" fill="#d7dde2" text-anchor="middle">Delay CV</text>
+<text x="187.25" y="125.79" font-family="Arial, sans-serif" font-size="1.7" fill="#d7dde2" text-anchor="middle">Assign 1</text>
+<text x="199.78" y="125.79" font-family="Arial, sans-serif" font-size="1.7" fill="#d7dde2" text-anchor="middle">Assign 2</text>
+<text x="212.31" y="125.79" font-family="Arial, sans-serif" font-size="1.7" fill="#d7dde2" text-anchor="middle">Assign 3</text>
+</svg>
