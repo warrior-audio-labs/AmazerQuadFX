@@ -131,6 +131,7 @@ struct AmazerQuadFX : Module {
 		DELAY_TIME_PARAM, DELAY_SYNC_PARAM, DELAY_FEEDBACK_PARAM, DELAY_PINGPONG_PARAM, DELAY_MIX_PARAM, DELAY_SEND_PARAM,
 		REVERB_DECAY_PARAM, REVERB_PREDELAY_PARAM, REVERB_TONE_PARAM, REVERB_MIX_PARAM, REVERB_SEND_PARAM,
 		MAIN_LEVEL_PARAM,
+		BYPASS_PARAM,
 		PARAMS_LEN
 	};
 	enum InputId {
@@ -422,6 +423,7 @@ struct AmazerQuadFX : Module {
 			auto* q = configParam<SignedPercentQuantity>(MAIN_LEVEL_PARAM, 0.f, 2.f, 1.f, "Main Level");
 			q->effKind = 12;
 		}
+		configSwitch(BYPASS_PARAM, 0.f, 1.f, 0.f, "Bypass", {"Off", "On"});
 
 		configInput(AUDIO_LEFT_INPUT, "Audio Left Input");
 		configInput(AUDIO_RIGHT_INPUT, "Audio Right Input");
@@ -630,6 +632,15 @@ struct AmazerQuadFX : Module {
 
 		auto inV = [&](int id) { return inputs[id].isConnected() ? fxSan(inputs[id].getVoltage(0)) : 0.f; };
 		auto cvNorm = [&](int id) { return fxClampf(inV(id), -10.f, 10.f) / 10.f; };
+
+		if (paramVal(BYPASS_PARAM) > 0.5f) {
+			// Global dry-through bypass: original unaffected audio passes through to main outputs.
+			float inL = fxClampf(inV(AUDIO_LEFT_INPUT), -10.f, 10.f);
+			float inR = inputs[AUDIO_RIGHT_INPUT].isConnected() ? fxClampf(inV(AUDIO_RIGHT_INPUT), -10.f, 10.f) : inL;
+			outputs[MAIN_LEFT_OUTPUT].setVoltage(inL);
+			outputs[MAIN_RIGHT_OUTPUT].setVoltage(inR);
+			return;
+		}
 
 		// Gate / clock edges
 		float gateV = inV(GATE_INPUT);
@@ -1059,6 +1070,7 @@ struct AmazerQuadFXWidget : ModuleWidget {
 		addParam(createParamCentered<RoundBlackKnob>(Vec(201.f, 318.f), module, AmazerQuadFX::REVERB_MIX_PARAM));
 		addParam(createParamCentered<RoundBlackKnob>(Vec(253.f, 318.f), module, AmazerQuadFX::REVERB_SEND_PARAM));
 		addParam(createParamCentered<RoundBlackKnob>(Vec(305.f, 318.f), module, AmazerQuadFX::MAIN_LEVEL_PARAM));
+		addParam(createParamCentered<CKSS>(Vec(357.f, 318.f), module, AmazerQuadFX::BYPASS_PARAM));
 
 		// Jack row y=350
 		addInput(createInputCentered<PJ301MPort>(Vec(35.f, 350.f), module, AmazerQuadFX::AUDIO_LEFT_INPUT));
